@@ -90,6 +90,7 @@ Other open source projects that use Argo:
 * [Couler](https://github.com/couler-proj/couler) provides a unified interface for constructing and managing workflows on different workflow engines.
 * [deployKF](https://github.com/deployKF/deployKF) effortlessly integrates Kubeflow, and leading MLOps tools on Kubernetes into open ML platforms (uses Argo CD and Argo Workflows).
 * [Devtron](https://github.com/devtron-labs/devtron) is a Web-Based CI/CD Platform for Kubernetes, powered by Argo.
+* [EnvMap](https://github.com/ammar-hassoun/envmap) is a self-hosted DevOps control plane that shows Argo CD applications from several controllers with sync state, health, resource map, diffs and history, and syncs, refreshes or rolls them back with a typed confirmation.
 * [Flowify](https://equinor.github.io/flowify-documentation/) Collaborative no code UI for Argo Workflows.
 * [gitlab-environment-argocd-generator](https://gitlab.com/tholcman/gitlab-environment-argocd-generator) is an ApplicationSet plugin generator that provides the commit SHA, ref and an optional JSON job artifact of a GitLab environment's last deployment.
 * [Juno](https://github.com/lumindigital/juno) is an Argo Workflows Generator written in Typescript. Juno helps take the pain out of writing workflows in YAML
