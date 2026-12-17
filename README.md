@@ -141,6 +141,7 @@ Please check out the [official Argo Project blog](https://blog.argoproj.io/). Ad
 * [Argo CD and Crossplane for Managing the Whole Application Stack](https://blog.upbound.io/argo-crossplane-managing-application-stack/)
 * [Argo CD Best Practices](https://codefresh.io/argo-platform/argo-cd-best-practices/)
 * [Argo CD Build Environment Examples](https://akuity.io/blog/argo-cd-build-environment-examples/)
+* [Argo CD Sync Waves and Hooks: Running Database Migrations in the Right Order](https://www.oreonit.com/argo-cd-sync-waves-and-hooks/)
 * [ArgoCD Best Practices You Should Know](https://datree.io/resources/argocd-best-practices-you-should-know)
 * [ArgoCD Multi-cluster Deployments](https://deb4sh.github.io/2023/03/22/2023-02-09-DevOpsStories-ArgoCD-MultiCluster-Deployments/)
 * [ArgoCon 2021 Akuity Team Recap](https://akuity.io/blog/argocon-2021-akuity-team-recap/)
